@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import "./App.css";
 import {
   CATEGORIES, today, validateExpense, createExpense, totalAmount, formatINR,
-} from "./utils/expenses";
+} from "./expenses.js";
 
 const STORAGE_KEY = "expense-tracker:v1";
 
